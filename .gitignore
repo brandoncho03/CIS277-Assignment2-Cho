@@ -1,0 +1,11 @@
+packet_queue
+my_tests
+*.exe
+*.o
+*.obj
+Debug/
+Release/
+.vs/
+build/
+cmake-build-debug/
+__pycache__/
